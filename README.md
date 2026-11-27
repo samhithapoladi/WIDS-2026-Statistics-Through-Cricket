@@ -2,7 +2,7 @@
 
 **Is It Really Luck? Statistics Through Cricket Data**
 
-This Winter in Data Science project is being conducted under Analytics Club and is mentored by `<Your Name>` and `<Co-mentor Name>`.
+This Winter in Data Science project is being conducted under Analytics Club and is mentored by Samhitha Poladi and Advay Mayank.
 
 ## Contents
 
