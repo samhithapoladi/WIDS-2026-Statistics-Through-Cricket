@@ -121,7 +121,7 @@ This is not required for the project, but learning Git will be extremely useful 
 ### Practice notebooks
 
 google collab - `<pls paste collab link here>`
-github upload - `<upload file onto github and then paste link here>`
+github upload - [Week 0 Notebook](notebooks/Week0_Tools_and_First_Simulation.ipynb)
 
 ### Dataset
 
