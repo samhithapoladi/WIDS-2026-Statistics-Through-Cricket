@@ -81,10 +81,10 @@ and start a notebook with `jupyter notebook`.
 
 ## Communication and Submissions
 
-- Group chat / forum: `<add link here>`
-- Weekly submission: one notebook per week, shared via `<GitHub pull request / Google Drive folder / form link>`
-- Weekly deadline: `<add day and time here>`
-- Questions and doubts: `<add how and when to reach the mentors>`
+- Group chat / forum: `https://chat.whatsapp.com/LsZgsSnql5BDt7lWbvq25B`
+- Weekly submission: one notebook per week, shared via `<will update this later>`
+- Weekly deadline: `<will update this later>`
+- Questions and doubts: `<just text us lol>`
 
 ---
 
@@ -120,7 +120,8 @@ This is not required for the project, but learning Git will be extremely useful 
 
 ### Practice notebooks
 
-`<Add practice notebooks on Python, NumPy, pandas and Matplotlib in the "Week 0" folder and link them here.>`
+google collab - `<pls paste collab link here>`
+github upload - `<upload file onto github and then paste link here>`
 
 ### Dataset
 
@@ -130,7 +131,7 @@ We use free ball-by-ball data from **Cricsheet**.
 - Downloads: https://cricsheet.org/downloads/
 - File format explanation: https://cricsheet.org/format/
 
-Please read Cricsheet's terms of use on their site before using the data.
+Please read Cricsheet's terms of use on their site before using the data. `really doesn't matter lolll`
 
 ### Week 0 Task
 
