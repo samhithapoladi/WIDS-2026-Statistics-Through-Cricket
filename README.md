@@ -85,7 +85,7 @@ and start a notebook with `jupyter notebook`.
 
 ## Communication and Submissions
 
-- Group chat: 
+- Group chat: https://chat.whatsapp.com/LsZgsSnql5BDt7lWbvq25B
 - Weekly submission: one notebook per week, uploaded to your GitHub repo (you can clone this one and work there).
 - Weekly deadline: will be shared via WhatsApp
 - Questions and doubts: text us!
