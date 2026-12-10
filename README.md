@@ -157,8 +157,8 @@ We use free ball-by-ball data from **Cricsheet**.
 
 Starter files for beginners: matches.csv and overs.csv uploaded. You will use two simple tables:
 
-- `matches.csv`: one row per match (`match_id`, `date`, `season`, `venue`, `team1`, `team2`, `toss_winner`, `toss_decision`, `winner`, `first_innings_runs`, `second_innings_runs`)
-- `overs.csv`: one row per over (`match_id`, `innings`, `over`, `runs`, `wickets`)
+- `data/matches.csv`
+- `data/overs.csv`
 
 You are welcome to use the raw Cricsheet files instead if you want a challenge.
 
