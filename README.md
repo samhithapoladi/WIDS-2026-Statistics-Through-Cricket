@@ -54,9 +54,9 @@ By the end of this project you will be able to:
 
 ## How the Project Works
 
-- Each week has a **reading and watching list** and a **coding task**. Do the tasks in Jupyter notebooks (Google Colab is fine).
+- Each week has a **reading and watching list** and a **coding task**. Do the tasks in the Jupyter notebooks (open in VS code).
 - One rule for the whole project: **implement first, then verify with a library.** For example, write your own t-test, then compare it with `scipy.stats`.
-- Everything is free. The only paid book is Sheldon Ross, and it is optional.
+- Everything is free. We’ve uploaded the book by Sheldon Ross, but it is optional.
 - Ask questions early. Being stuck for a long time without asking is the most common way to fall behind.
 - Expect around **5 to 7 hours per week**. Week 2 is the heaviest.
 
@@ -82,8 +82,8 @@ and start a notebook with `jupyter notebook`.
 ## Communication and Submissions
 
 - Group chat / forum: `https://chat.whatsapp.com/LsZgsSnql5BDt7lWbvq25B`
-- Weekly submission: one notebook per week, shared via `<will update this later>`
-- Weekly deadline: `<will update this later>`
+- Weekly submission: one notebook per week, upload to your own GitHub repo (you can clone this one and work there).
+- Weekly deadline: will be shared through WhatsApp.
 - Questions and doubts: `<just text us lol>`
 
 ---
@@ -120,7 +120,6 @@ This is not required for the project, but learning Git will be extremely useful 
 
 ### Practice notebooks
 
-google collab - `<pls paste collab link here>`
 github upload - [Week 0 Notebook](notebooks/Week0_Tools_and_First_Simulation.ipynb)
 
 ### Dataset
@@ -130,8 +129,6 @@ We use free ball-by-ball data from **Cricsheet**.
 - Home: https://cricsheet.org/
 - Downloads: https://cricsheet.org/downloads/
 - File format explanation: https://cricsheet.org/format/
-
-Please read Cricsheet's terms of use on their site before using the data. `really doesn't matter lolll`
 
 ### Week 0 Task
 
